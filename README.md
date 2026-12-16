@@ -9,7 +9,7 @@ corner shop, 7 hidden differences. Click either picture; both panels ring
 the find and the counter ticks down. Hint, zoom, timer, misses, replay,
 keyboard crosshair (arrows + Space), and a stacked layout on phones.
 
-- **Play online:** [Launch Moon Mart](https://3356292011k-blip.github.io/moon-mart-spot-difference/game/)
+- **Play online:** [Launch Moon Mart](https://klavier-onn.github.io/moon-mart-spot-difference/game/)
 - **Play locally:** open `game/index.html` in a desktop browser (no network needed), or serve the folder with any static server.
 
 ## Preview
